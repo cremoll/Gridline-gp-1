@@ -2,7 +2,7 @@
 
 An original 3D open-wheel racing game that runs in the browser and installs on a phone like an app.
 
-**Play:** https://cremoll.github.io/Gridline-gp-1/
+**Play:** https://cremoll.github.io/Gridline-gp-1/ (hosted with GitHub Pages from the `main` branch)
 
 ## Put it on your phone
 1. Open the link above on your phone and play once while online, so it caches everything.
