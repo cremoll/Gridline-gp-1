@@ -1,0 +1,25 @@
+{
+  "name": "gridline-gp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gridline GP mobile app (web app in www/, wrapped with Capacitor for Android and iOS).",
+  "scripts": {
+    "serve": "npx http-server www -p 8080 -c-1",
+    "add:android": "npx cap add android",
+    "add:ios": "npx cap add ios",
+    "sync": "npx cap sync",
+    "open:android": "npx cap open android",
+    "open:ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/ios": "^9.1.1",
+    "@capacitor/screen-orientation": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.1"
+  },
+  "engines": { "node": ">=24" }
+}

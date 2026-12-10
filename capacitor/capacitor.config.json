@@ -1,0 +1,11 @@
+{
+  "appId": "com.example.gridlinegp",
+  "appName": "Gridline GP",
+  "webDir": "www",
+  "backgroundColor": "#0a0b0e",
+  "android": { "backgroundColor": "#0a0b0e" },
+  "ios": { "backgroundColor": "#0a0b0e", "contentInset": "never" },
+  "plugins": {
+    "StatusBar": { "overlaysWebView": true, "style": "DARK" }
+  }
+}
